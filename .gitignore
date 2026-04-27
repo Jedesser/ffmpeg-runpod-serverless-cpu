@@ -1,0 +1,11 @@
+.venv/
+temp_assets/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+tasks/religious_reel.json
+docs/directus_integration_blueprint.md
+.env
+env
